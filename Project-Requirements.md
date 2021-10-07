@@ -15,6 +15,7 @@
   * Überwachungskameras
 * Items/Gadgets
   * Splatoon-Fähigkeit
+  * Münzen zum Werfen (Ablenkung der Wachen)
 * Score-System
 
 ### Nice to have
