@@ -8,12 +8,13 @@
 * Bilder anmalen
 
 ### Should have
-* Wachen ändern ihr verhalten, wenn Bilder angemalt wurden
+* Wachen ändern ihr Verhalten, wenn Bilder angemalt wurden
 * Verschiedene Gegnertypen
   * Hunde
   * Überwachungskameras
 * Items/Gadgets
   * Splatoon-Fähigkeit
+* Score-System
 
 ### Nice to have
-
+* Tasks
