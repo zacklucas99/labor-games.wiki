@@ -6,7 +6,8 @@
   * Reagieren, wenn sie Spieler sehen
 * Zugangsbeschränkung für Bereiche
 * Sicht der Wachen darstellen
-* Bilder anmalen
+* Fähigkeit Bilder anzumalen
+* Level bauen
 
 ### Should have
 * Wachen ändern ihr Verhalten, wenn Bilder angemalt wurden
