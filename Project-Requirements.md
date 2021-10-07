@@ -13,7 +13,7 @@
   * Hunde
   * Überwachungskameras
 * Items/Gadgets
-  ** Splatoon-Fähigkeit
+  * Splatoon-Fähigkeit
 
 ### Nice to have
 
