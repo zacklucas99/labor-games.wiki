@@ -23,5 +23,5 @@ Wenn sich der Spieler im Sichtbereich einer Wache befindet, wird der Sichtkegel 
 
 ## Animation der Wachen
 
-Die Wachen wurden grundlegend anhand des Tutorials Unity NavMesh Tutorial - Animated Character (https://www.youtube.com/watch?v=blPglabGueM) mithilfe des ThirdpersonControllers und Animationen aus den Unity Standard Assets animiert.
+Die Wachen wurden grundlegend anhand des Tutorials Unity NavMesh Tutorial - Animated Character (https://www.youtube.com/watch?v=blPglabGueM) mithilfe des ThirdPersonControllers und Animationen aus den Unity Standard Assets animiert.
 
