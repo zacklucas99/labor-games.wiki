@@ -30,8 +30,13 @@
   * Unsichtbarkeit / Tarnung
   * Möglichkeit Wachen durch Wände hindurch zu sehen
 * Tasks
+  * Ein bestimmtes Gemälde anmalen  
 * Score-System
+  * Punkte für angemalte Bilder
+  * Punkte für abschließen des Levels, ohne entdeckt zu werden
 * Minimap
+  * Machen mit Sichtfeldern eingezeichnet
+  * Ziele der Tasks sind eingezeichnet 
 * Sichtfeld der Wachen einschränken (z.B. Müdigkeit)
 * Wache ausschalten (z.B. Tazer)
 * Behavior trees
