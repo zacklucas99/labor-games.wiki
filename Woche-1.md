@@ -25,3 +25,8 @@ Wenn sich der Spieler im Sichtbereich einer Wache befindet, wird der Sichtkegel 
 
 Die Wachen wurden grundlegend anhand des Tutorials Unity NavMesh Tutorial - Animated Character (https://www.youtube.com/watch?v=blPglabGueM) mithilfe des ThirdPersonControllers und Animationen aus den Unity Standard Assets animiert.
 
+## Third Person Controller
+Der Third Person Controller mit Cinemachine baut auf folgendes Tutorial auf: https://www.youtube.com/watch?v=4HpC--2iowE
+Der Spieler dreht sich bei Betätigung der Steuerungstasten dabei immer in Blickrichtung der Kamera.
+Des Weiteren wurde noch das Springen und Fallen des Players implementiert. 
+(Hierbei wurde sich daran orientiert: https://www.youtube.com/watch?v=qITXjT9s9do)
