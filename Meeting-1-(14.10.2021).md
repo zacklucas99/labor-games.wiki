@@ -1,13 +1,13 @@
 ## Allgemein
 * guter Projektfortschritt (gut, dass schon etwas entwickelt wurde)
 * Zu wenig Must haves
-* Requirements zu ungenau (Intelligenz der Spieler)
+* Requirements zu ungenau (z.B. Intelligenz der Spieler)
 
 
 ## Weitere Ideen
 * Gadgets
-* * Unsichtbarkeit / Tarnung
-* * Möglichkeit Wachen durch Wände hindurch zu sehen
+  * Unsichtbarkeit / Tarnung
+  * Möglichkeit Wachen durch Wände hindurch zu sehen
 
 * Kameras deaktivieren (z.B. Knopf im Kontrollraum)
 * Sichtfeld der Wachen einschränken (z.B. Müdigkeit)
@@ -21,8 +21,8 @@
 ## Präsentation (21.10.2021)
 * 10 min
 * Gliederung
-**  Inspiration
-**  Bisheriger Stand
-* * Was ist noch geplant?
-* * Herausforderungen und Risiken
-* * Unity Komponenten
+  * Inspiration
+  * Bisheriger Stand
+  * Was ist noch geplant?
+  * Herausforderungen und Risiken
+  * Unity Komponenten
