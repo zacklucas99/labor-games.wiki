@@ -18,6 +18,8 @@
   * Splatoon-Fähigkeit
   * Münzen zum Werfen (Ablenkung der Wachen)
 * Score-System
+* Minimap
 
 ### Nice to have
+* Rein-/Rauszoomen mit Mausrad
 * Tasks
