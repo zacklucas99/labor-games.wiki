@@ -15,3 +15,9 @@ Zusätzlich wurden einige benutzerdefinierte Nodes(Behaviou Tree/Custom Nodes) f
 
 Anahand des Editors aus dem Tutorial kann nun ein Baum wie folgt aufgebaut werden:
 ![grafik](https://user-images.githubusercontent.com/40867286/137918098-4c2722e9-10d3-417d-a9b6-fbba87dfe515.png)
+
+## Verhalten der Wachen
+Die Officer-Komponenten wurde an den nodebasierten Entwicklungsstil des Behaviour Trees angepasst. 
+Außerdem wurde das Verhalten des Wächters wie folgt verändert:
+* Wächter dreht sich an Stopppunken seiner Route erst zurück in die Richtung von der er kam und Anschließend in die Richtung, in die er sich bewegen möchte
+* Wenn der Wächter den Spieler verfolgt, geht er nicht mehr sofort zurück zu seiner Route, sobald er den Spieler aus dem Blick verliert, sondern bewegt sich zum letzten Punk, an dem Er den Spieler gesehen hat, wartet dann und geht anschließend zurück auf seine Route
