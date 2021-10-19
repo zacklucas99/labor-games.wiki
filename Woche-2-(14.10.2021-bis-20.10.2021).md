@@ -9,7 +9,7 @@ Die Umrandung wurde anhand von Shadern umgesetzt, wobei sich hieran orientiert w
 ![Interaktion mit Gemälden](https://cdn.discordapp.com/attachments/700733752346935407/899954577732947998/unknown.png)
 
 ## Behaviour Trees
-Behaviour Trees bieten eine Möglichkeit, komplexe AI-Aktionen in einem Projekt zu managen. Aufgrund dessen, dass die Aktionen des Wächters teilweise sehr komplex werden können, haben wir uns auf Hinweis von Herrn Reichert dazu entschlossen, Behaviour Trees in unserem Projekt umzusetzen. Für die Grundlegende Implementierung wurden die Tutorials _Behaviour Tree Editor with UI Builder - Part1 [AI #12](https://www.youtube.com/watch?v=nKpM98I7PeM) und Behaviour Tree Editor with UI Builder - Part2 [AI #12](https://www.youtube.com/watch?v=jhB_GFgS6S0)_ verwendet.
+Behaviour Trees bieten eine Möglichkeit, komplexe AI-Aktionen in einem Projekt zu managen. Aufgrund dessen, dass die Aktionen des Wächters teilweise sehr komplex werden können, haben wir uns auf Hinweis von Herrn Reichert dazu entschlossen, Behaviour Trees in unserem Projekt umzusetzen. Für die Grundlegende Implementierung wurden die Tutorials _Behaviour Tree Editor with UI Builder - Part1 [AI #12] (https://www.youtube.com/watch?v=nKpM98I7PeM) und Behaviour Tree Editor with UI Builder - Part2 [AI #12] (https://www.youtube.com/watch?v=jhB_GFgS6S0)_ verwendet.
 
 Zusätzlich wurden einige benutzerdefinierte Nodes(Behaviou Tree/Custom Nodes) für die Umsetzung des Wächter-Verhaltens, sowie ein paar Änderungen am UI-Verhalten vorgenommen.
 
