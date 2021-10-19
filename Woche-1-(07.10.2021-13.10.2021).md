@@ -1,4 +1,3 @@
-# Woche 1 (07.10.2021-13.10.2021)
 ## Charaktere erstellt
 In der ersten Woche wurden schon einmal Charaktere (ein Wächter, ein Dieb) modelliert. Das Design dieser kann sich aber noch verändern. Die Charaktere sind auch schon gerigged und können die Animationen eines Humanoiden Avatars verwenden.
 
