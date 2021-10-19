@@ -7,3 +7,6 @@ Zunächst wurden einfache Quader eingefügt, welche Gemälde darstellen sollen. 
 Die Umrandung wurde anhand von Shadern umgesetzt, wobei sich hieran orientiert wurde: https://www.youtube.com/watch?v=SlTkBe4YNbo
 
 ![Interaktion mit Gemälden](https://cdn.discordapp.com/attachments/700733752346935407/899954577732947998/unknown.png)
+
+## Behaviour Trees
+![grafik](https://user-images.githubusercontent.com/40867286/137918098-4c2722e9-10d3-417d-a9b6-fbba87dfe515.png)
