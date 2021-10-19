@@ -19,5 +19,5 @@ Anahand des Editors aus dem Tutorial kann nun ein Baum wie folgt aufgebaut werde
 ## Verhalten der Wachen
 Die Officer-Komponenten wurde an den nodebasierten Entwicklungsstil des Behaviour Trees angepasst. 
 Außerdem wurde das Verhalten des Wächters wie folgt verändert:
-* Wächter dreht sich an Stopppunken seiner Route erst zurück in die Richtung von der er kam und Anschließend in die Richtung, in die er sich bewegen möchte
+* Wächter dreht sich an Stopppunken seiner Route erst zurück, in die Richtung von der er kam und anschließend in die Richtung, in die er sich bewegen möchte
 * Wenn der Wächter den Spieler verfolgt, geht er nicht mehr sofort zurück zu seiner Route, sobald er den Spieler aus dem Blick verliert, sondern bewegt sich zum letzten Punk, an dem Er den Spieler gesehen hat, wartet dann und geht anschließend zurück auf seine Route
