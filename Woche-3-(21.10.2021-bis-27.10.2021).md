@@ -7,7 +7,7 @@ Wenn der Wächter einen Spieler findet läuft er ihm hinterher. Sobald er den Sp
 ![grafik](https://user-images.githubusercontent.com/40867286/138899670-7f0647e7-08a6-4c4c-975d-101c3a178920.png)
 
 ### Rotation
-Die Rotation des Spielers wurde mithilfe von Animationen und einer Erweiterung des ThirdPersonControllers von Unity so angepasst, dass der Spieler sich nicht mehr so abgehackt dreht.
+Die Rotation des Wächters wurde mithilfe von Animationen und einer Erweiterung des ThirdPersonControllers von Unity so angepasst, dass der Spieler sich nicht mehr so abgehackt dreht.
 
 ## Objekte
 Weitere Objekte wurden in Blender modelliert, wie Beispielsweise ein Bild, bei welchem man die Textur austauschen kann,ein Grammphon als Soundquelle und eine Münze, die der Spieler später als Ablenkung werfen können soll
