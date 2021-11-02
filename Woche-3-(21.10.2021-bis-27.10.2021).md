@@ -15,3 +15,8 @@ Weitere Objekte wurden in Blender modelliert, wie Beispielsweise ein Bild, bei w
 ![grafik](https://user-images.githubusercontent.com/40867286/138900218-f3d6a251-3aad-4089-8d47-9b566deaf902.png)
 ![grafik](https://user-images.githubusercontent.com/40867286/138900333-9f4adbe8-93c2-4512-af8e-a0618e951dc1.png)
 ![grafik](https://user-images.githubusercontent.com/40867286/138900425-82c146bc-a796-4f34-974a-3617d98a90dc.png)
+
+## Verbesserung der Interaktion mit Objekten
+Bisher wurde die Interaktion mit Objekten nur mit einem simplen RayCast von der Mitte der Kamera umgesetzt. Das hatte zur Folge, dass die Mitte der Kamera direkt auf dem Interaktionsobjekt drauf sein musste (man hatte wenig Spielraum) und man konnte auch durch Wände hindurch mit Objekten interagieren.
+Diese Probleme wurden nun gelöst:
+Zunächst geht ein RayCast mit bestimmter Länge von der Mitte der Kamera aus und erfasst die erste Kollision mit einer Wand oder Interaktionsobjekt. Dann wird ein OverlapSphere mit bestimmtem Radius an diese Stelle gesetzt. Sobald ein Interaktionsobjekt in dieser Sphere ist, kann mit diesem interagiert werden. 
