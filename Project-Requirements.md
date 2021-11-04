@@ -45,3 +45,4 @@
 * Coop
 * Rein-/Rauszoomen mit Mausrad
 * Sicht der Wachen durch Taschenlampe darstellen
+* Kommunikation der Wachen untereinander
