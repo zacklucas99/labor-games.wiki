@@ -1,1 +1,3 @@
-.
+# Wurflinie der Münze
+Hält man Rechtsklick gedrückt, sieht man nun die vorkalkulierte Fluglinie der Münze. Am Ende der Fluglinie wird dann der Bereich, in dem die Münze aufkommt anhand eines Kreises markiert. Wenn man dann Linksklick drückt (während man Rechtsklick hält), wirft man die Münze an der Fluglinie entlang. Dazu wurde das Werfverhalten verbessert.
+Für die Fluglinie wurde sich hieran orientiert: https://www.youtube.com/watch?v=6mJMmF5sLxk
