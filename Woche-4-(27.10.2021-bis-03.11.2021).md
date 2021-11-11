@@ -12,3 +12,6 @@ Die Überwachugnskamera wurde modelliert und für Unity richtig ausgerichtet.
 Es wurde ein einfaches Verhalten für die Kamera mittels Behaviour Trees definiert. Die Kamera kann eine bestimmte Abfolge von Positionen einnehmen und dort kurz warten. Für das Verhalten wurde folgende Lernressource von Unity verwendet und ein wenig abgeändert:https://docs.unity3d.com/ScriptReference/Vector3.RotateTowards.html
 
 ![grafik](https://user-images.githubusercontent.com/40867286/140397465-395200fc-a73e-4054-8274-269fd77f5e42.png)
+
+## Werfen einer Münze
+Der Spieler kann nun mit Linksklick eine Münze werfen.
