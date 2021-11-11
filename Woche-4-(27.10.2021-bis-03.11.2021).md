@@ -13,5 +13,5 @@ Es wurde ein einfaches Verhalten für die Kamera mittels Behaviour Trees definie
 
 ![grafik](https://user-images.githubusercontent.com/40867286/140397465-395200fc-a73e-4054-8274-269fd77f5e42.png)
 
-## Werfen einer Münze
+# Werfen einer Münze
 Der Spieler kann nun mit Linksklick eine Münze werfen.
