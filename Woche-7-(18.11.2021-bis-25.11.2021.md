@@ -1,5 +1,5 @@
 # Officer
-Der Wächter bemerkt nun Veränderungen in seiner Umgebung. Falls zum Beispiel ein bemaltes Bild in seinem Blickfeld ist, geht er dort hin, schaut es sich an und ein Ausrufezeichen erscheint über ihm. Bei Münzen geht er zu diesen hin und hebt diese Auf.
+Der Wächter bemerkt nun Veränderungen in seiner Umgebung. Falls zum Beispiel ein bemaltes Bild in seinem Blickfeld ist, geht er dort hin, schaut es sich an und ein Ausrufezeichen erscheint über ihm. Bei Münzen geht er zu diesen hin und hebt diese auf.
 
 ![grafik](https://user-images.githubusercontent.com/40867286/143395852-824633f9-e490-4315-b7f1-fd979c98918e.png)
 
