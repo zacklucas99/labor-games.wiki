@@ -1,5 +1,6 @@
 # Kamera
 Die Kamera folgt nun dem Spieler, falls er sich im Sichtfeld befindet. Außerdem gibt die Kamera allen Wächtern im Radius ein Alarm-Signal. Zudem kann mithilfe von Render-Textures beispielsweise die aktuelle Sicht der Kamera auf Objekten, wie beispielsweise einem Computer-Monitor angezeigt werden.
+
 Tutorial für RenderTextures:https://www.youtube.com/watch?v=Goqe5IorfN0
 
 ![grafik](https://user-images.githubusercontent.com/40867286/143394574-2eb95507-3aee-4436-a270-06e213383403.png)
