@@ -1,4 +1,4 @@
-### Sound
+# Sound
 Es wurde eine vereifnachte Soundsimulation erstellt. Die Lautstärke nimmt mit der Distanz von der Soundquelle linear ab. Falls eine Wand zwischen dem Wächster und der Soundquelle ist, wird ein konstanter Wert abgezogen. Der Officer hat einen Threshold bis zu welcher Lautstärke er ein Geräusch hört. Es wurde das Script SoundObject als emitter erstellt und das Script SoundReceiver als Receiver. Die Verbreitung des Soudns sieht aus wie folgt:
 ![grafik](https://user-images.githubusercontent.com/40867286/143394253-2a3330e5-ecbe-4060-b726-c55afe113e1f.png)
 
