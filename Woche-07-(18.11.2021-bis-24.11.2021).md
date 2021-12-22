@@ -10,3 +10,4 @@ Boden-Textur von:
 ![grafik](https://user-images.githubusercontent.com/40867286/143395600-6e65504b-1e7c-4517-ad58-fa43aa51f2b0.png)
 
 # Visuelle Darstellung des Inventars
+Kleine Leiste unten, die die Items im Inventar anzeigt. Das mittlere Item ist ausgewählt. Mit dem Mausrad kann man durch die Items scrollen. Es gibt die Möglichkeit, dass sich das Inventar nach einer bestimmten Zeit nach dem Scrollen ausblendet. (Diese Funktion ist aktuell deaktiviert)
