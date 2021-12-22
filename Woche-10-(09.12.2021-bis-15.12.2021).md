@@ -6,4 +6,4 @@ Das Anmalen von Gemälden ist nun animiert. Erst wenn die Animation durchgelaufe
 # Verstecken im Schrank
 Ein selbt gemodellter Schrank wurde eingefügt. Steht man davor und visiert ihn an, so sieht man eine Interaktions-Outline. Drückt man 'E', so befindet man sich in dem Schrank und man kann nicht mehr von den Wachen gesehen werden. Drückt man nochmal 'E', so ist man nicht mehr im Schrank.
 
-![grafik](https://cdn.discordapp.com/attachments/700733752346935407/923233359193342002/unknown.png)
+![grafik](https://camo.githubusercontent.com/92c9546aadc82bac75f50b8c19a808b052e8bd01d3b8600539006fcb457e31a3/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3730303733333735323334363933353430372f3932333233333335393139333334323030322f756e6b6e6f776e2e706e67)
