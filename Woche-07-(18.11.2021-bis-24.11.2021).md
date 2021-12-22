@@ -12,4 +12,4 @@ Boden-Textur von:
 # Visuelle Darstellung des Inventars
 Kleine Leiste unten, die die Items im Inventar anzeigt. Das mittlere Item ist ausgewählt. Mit dem Mausrad kann man durch die Items scrollen. Es gibt die Möglichkeit, dass sich das Inventar nach einer bestimmten Zeit nach dem Scrollen ausblendet. (Diese Funktion ist aktuell deaktiviert)
 
-![grafik](https://cdn.discordapp.com/attachments/700733752346935407/923231812103323688/unknown.png)
+![grafik](https://camo.githubusercontent.com/6f365f5748586e81462fd101c5d82ad550e8672c3e4bf2d6b359e6cc2a5e31b4/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3730303733333735323334363933353430372f3932333233313831323130333332333638382f756e6b6e6f776e2e706e67)
