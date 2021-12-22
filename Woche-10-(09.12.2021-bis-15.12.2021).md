@@ -1,7 +1,7 @@
 # Paint-Animation des Spielers
 Das Anmalen von Gemälden ist nun animiert. Erst wenn die Animation durchgelaufen ist, ist das Gemälde auch verunstaltet. Bewegt man sich während der Animation, so bricht diese ab und das Gemälde ist noch nicht verunstaltet.
 
-![grafik](https://cdn.discordapp.com/attachments/700733752346935407/923232488812322856/unknown2.png)
+![grafik](https://camo.githubusercontent.com/da9efb53e320215e8a14e4de5a39026141d80ca5430688d17d7fa043d2db3108/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3730303733333735323334363933353430372f3932333233323438383831323332323835362f756e6b6e6f776e322e706e67)
 
 # Verstecken im Schrank
 Ein selbt gemodellter Schrank wurde eingefügt. Steht man davor und visiert ihn an, so sieht man eine Interaktions-Outline. Drückt man 'E', so befindet man sich in dem Schrank und man kann nicht mehr von den Wachen gesehen werden. Drückt man nochmal 'E', so ist man nicht mehr im Schrank.
