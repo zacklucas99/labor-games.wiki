@@ -8,3 +8,5 @@ Es wird versucht, ein komplexeres Level mithilfe von Blender zu erstellen. Das L
 Boden-Textur von:
 
 ![grafik](https://user-images.githubusercontent.com/40867286/143395600-6e65504b-1e7c-4517-ad58-fa43aa51f2b0.png)
+
+# Visuelle Darstellung des Inventars
