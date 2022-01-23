@@ -14,3 +14,4 @@ Die Szene wird nun neu gestartet, sobald der Spieler eine Wache berührt.
 Start mit Verhalten des Hundes. Der Hund bewegt sich auf seiner Route, ohne sich dabei, wie die Wächter an den Eckpunkten umzudrehen. Sobald der Hund den Spieler sieht, verfolgt er diesen und gibt dabei ein Alarm-Signal aus, welches die Koordinaten des Spielers verrät. Die Wachen, die im Alarm-Umkreis des Hundes sind, erhalten diesen Alarm und laufen anschließend zu der Position des Spielers. Der Hund kann die Szene, im Gegensatz zu den Wächtern nicht auotmatisch neu starten.
 
 Für den Hund wurde ein erstes Modell in Blender erstellt:
+![grafik](https://user-images.githubusercontent.com/40867286/150684058-0ebd0955-4577-4edd-822f-2ca1286a8ec6.png)
