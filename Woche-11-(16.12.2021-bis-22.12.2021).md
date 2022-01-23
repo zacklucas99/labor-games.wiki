@@ -3,3 +3,14 @@ Es wurde mit der Splatoon-Fähigkeit angefangen. Hält man Shift gedrückt, wäh
 
 Zusätzlich gibt es eine Cooldown-Leiste für diese Fähigkeit im UI. Diese Leiste nimmt während der Nutzung des Modus ab und lädt sich wieder auf, wenn man nicht in diesem Modus ist.
 Man geht aus dem "Splatoon"-Modus wieder raus, indem man entweder Shift loslässt, man sich nicht mehr bewegt oder die Cooldown-Leiste bei 0 angekommen ist. 
+
+# Spieler
+Bugfix. Der Spieler macht jetzt keine Geräusche mehr im Schrank. Dadurch bewegt sich die Wache nicht mehr dorthin.
+
+#Wächter
+Die Szene wird nun neu gestartet, sobald der Spieler eine Wache berührt. 
+
+# Hund
+Start mit Verhalten des Hundes. Der Hund bewegt sich auf seiner Route, ohne sich dabei, wie die Wächter an den Eckpunkten umzudrehen. Sobald der Hund den Spieler sieht, verfolgt er diesen und gibt dabei ein Alarm-Signal aus, welches die Koordinaten des Spielers verrät. Die Wachen, die im Alarm-Umkreis des Hundes sind, erhalten diesen Alarm und laufen anschließend zu der Position des Spielers. Der Hund kann die Szene, im Gegensatz zu den Wächtern nicht auotmatisch neu starten.
+
+Für den Hund wurde ein erstes Modell in Blender erstellt:
