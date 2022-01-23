@@ -18,7 +18,7 @@ Der Krug gibt jetzt einen Sound (Signal für Wächter) ab, sobald er zerbricht.
 
 # Blender-Level
 Überarbeitung des finalen Levels in Blender:
-Es wurden mehrere Bilder hinzugefügt. Die Farben wurden überarbeitet. Ein Schlüssel wurde für den Überwachungsraum hinzugefügt, sowie der Überwachungsraum ein wenig eingerichtet.
+Es wurden mehrere Bilder hinzugefügt. Die Farben wurden überarbeitet. Ein Schlüssel wurde für den Überwachungsraum hinzugefügt, sowie der Überwachungsraum ein wenig eingerichtet. Es wurden Säulen erstellt, von denen die Items später aufgehoben werden können.
 
 ![grafik](https://user-images.githubusercontent.com/40867286/150684235-68c789bb-b187-4504-b634-a63e16b25429.png)
 
