@@ -27,7 +27,7 @@ Knochen kann nun aufgehoben werden
 - Verschiedene Wachen hinzugefügt
 
 
-#Bugfixes
+# Bugfixes
 - Wächter bleiben nicht mehr stecken, wenn sie sich zum gleichen Ort bewegen
 - Beim Zerstören von Töpfen wurden ausversehen zwei zerstörte Krüge hinzugefügt
 - Wache läuft nicht mehr zum Alarm, sobald der Spieler aus dem Blickfeld verloren wurde
